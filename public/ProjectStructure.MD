@@ -27,6 +27,8 @@ cd author-book-app
 
 #   Install dependencies:
 npm install sequelize sqlite3
+npm install mysql2
+
 
 
 
