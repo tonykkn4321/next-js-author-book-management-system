@@ -28,7 +28,7 @@ cd author-book-app
 #   Install dependencies:
 npm install sequelize sqlite3
 npm install mysql2
-
+npm install pg pg-hstore  (for Postgret)
 
 
 
